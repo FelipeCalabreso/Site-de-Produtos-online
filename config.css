@@ -1,0 +1,205 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{ 
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+  height: 100vh;
+  overflow-y: hidden;
+  overflow-x: hidden;
+  background-color: white;
+}
+#cabeçalho{
+  z-index: 3;
+  position: sticky;
+  top: 0;
+}
+
+#header_cor{
+  position: absolute;
+  width: 100%;
+  height: 100px;
+  background-color: #01BBFF;
+  background: linear-gradient(0deg,rgba(177, 204, 204, 1) 0%, rgba(255, 255, 255, 1) 0%, rgba(112, 217, 255, 1) 0%, rgba(1, 187, 255, 1) 78%);
+  left: 0;
+}
+#logo{
+  height: 150px;
+  width: 150px;
+  background-image: url('../imagens/logo_Branco-removebg-preview.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#icon_perfil{
+  width: 40px;
+  height: 40px;
+  background-image: url('../imagens/perfil.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: absolute;
+  left: 200px;
+  top: 30px;
+  cursor: pointer;
+}
+
+#icon_carrinho{
+  width: 40px;
+  height: 40px;
+  background-image: url('../imagens/carrinho.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: absolute;
+  left: 280px;
+  top: 28px;
+  cursor: pointer;
+}
+
+#icon_config{
+  width: 40px;
+  height: 40px;
+  background-image: url('../imagens/config.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: absolute;
+  left: 360px;
+  top: 28px;
+  cursor: pointer;
+}
+
+#config_conteiner{
+    width: 1200px;
+    height: 88vh;
+    background-color: #b5dffd;
+    border: #2ea8ff;
+    position: absolute;
+    top: 110px;
+    right: 350px;
+    border-radius: 20px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    display: flex;
+    flex-direction: column;
+    flex-direction: flex-start;
+    border-width: 4px;
+    border-style: solid;
+    border-color: #2ea8ff;
+    gap: 50px;
+}
+#header-config{
+    position: absolute;
+    right: -2px;
+    width: 1197px;
+    height: 100px;
+    background-color: #2ea8ff;
+    border-radius: 20px;
+    top: -2px;
+}
+
+#config_conteiner p:first-child{
+    color: rgb(255, 255, 255);
+    font-size: xxx-large;
+    font-weight: bold;
+    margin: 20px;
+    z-index: 1;
+    letter-spacing: 3px;
+}
+.linha-opcao {
+    display: flex;
+    align-items: center;
+    width: 90%;
+    position: relative;
+    top: 100px;
+    margin-left: 10px;
+}
+
+.opcoes-texto {
+  font-size: 40px !important;
+    flex: 1;
+    text-align: left;
+}
+
+.opcoes {
+    flex: 1;
+    width: 250px;
+    height: 35px;
+    border-radius: 10px;
+    text-align: center;
+    border: #01BBFF solid;
+    outline: none;
+}
+
+#circulo-perfil{
+  position: relative;
+  width: 200px;
+  height: 200px;
+  top: 130px;
+  margin-left: 100px;
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100px;
+}
+
+#perfil p{
+  position: absolute;
+  top: 200px;
+  left: 500px;
+  font-size: xx-large;
+}
+
+#chk{
+  display: none;
+}
+
+.switch{
+  position: relative;
+  background-color: gray;
+  width: 90px;
+  height: 40px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  transition: all .5s ease-in-out;
+  cursor: pointer;
+}
+
+.slider{
+  position: absolute;
+  background-color: white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  transition: all .3s ease-in-out;
+}
+
+#chk:checked ~ .switch{
+  background-color: #2ea8ff;
+}
+
+#chk:checked ~ .switch .slider{
+  transform: translateX(49px);
+}
+
+#chk2{
+  display: none;
+}
+
+#chk2:checked ~ .switch{
+  background-color: #2ea8ff;
+}
+
+#chk2:checked ~ .switch .slider{
+  transform: translateX(49px);
+}
+

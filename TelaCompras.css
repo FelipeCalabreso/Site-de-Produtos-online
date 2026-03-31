@@ -1,0 +1,299 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{ 
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  overflow-y: auto;
+  height: 100vh;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+#cabeçalho{
+  z-index: 3;
+  position: sticky;
+  top: 0;
+ 
+}
+#header_cor{
+  position: absolute;
+  width: 100%;
+  height: 100px;
+  background-color: #01BBFF;
+  background: linear-gradient(0deg,rgba(177, 204, 204, 1) 0%, rgba(255, 255, 255, 1) 0%, rgba(112, 217, 255, 1) 0%, rgba(1, 187, 255, 1) 78%);
+  left: 0;
+}
+#logo{
+  height: 150px;
+  width: 150px;
+  background-image: url('../imagens/logo_Branco-removebg-preview.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#pesquisa{
+  width: 1200px;
+  height: 40px;
+  position: absolute;
+  top: 20px;
+  left: 250px;
+  border-radius: 29px;
+  outline: none;
+  font-size: x-large;
+  padding: 30px;
+  border: none;
+}
+
+#icon_perfil{
+    width: 40px;
+    height: 40px;
+    background-image: url('../imagens/perfil.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    left: 200px;
+    top: 30px;
+    cursor: pointer;
+      transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+#icon_perfil:hover{
+    width: 40px;
+    height: 40px;
+    background-image: url('../imagens/perfil.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    transform: rotate(15deg);
+    left: 200px;
+    top: 22px;
+    cursor: pointer;
+}
+
+#icon_carrinho{
+    width: 40px;
+    height: 40px;
+    background-image: url('../imagens/carrinho.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    left: 280px;
+    top: 28px;
+    cursor: pointer;
+    transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+#icon_carrinho:hover{
+    width: 40px;
+    height: 40px;
+    background-image: url('../imagens/carrinho.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+     transform: rotate(15deg);
+    left: 280px;
+    top: 20px;
+    cursor: pointer;
+}
+
+
+#icon_config{
+    width: 40px;
+    height: 40px;
+    background-image: url('../imagens/config.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    left: 360px;
+    top: 28px;
+    cursor: pointer;
+    transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+#icon_config:hover{
+    width: 40px;
+    height: 40px;
+    background-image: url('../imagens/config.png');
+    background-repeat: no-repeat;
+    background-size: cover;     
+    left: 360px;
+    top: 20px;
+    cursor: pointer;
+     transform: rotate(15deg);
+    
+
+}
+.templatenome{
+  position:absolute;
+  width:750px;
+  height: 70px;
+  top: 100px;
+  left: 10px;
+  font-size: xxx-large;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: bold;
+
+}
+.conteinercompras{
+position: absolute;
+width:2000px;
+height:2000px;
+top: 125px;
+background-color: rgb(255, 255, 255);
+}
+#addcarrinho{
+  position: absolute;
+    width: 450px;
+    height: 100px;
+    margin: 20px;
+    background: none;
+    border-radius: 10px;
+    border-color: #01a2ff;
+    border-style: solid;
+    left: 50px;
+    top: 600px;
+    color: #01a2ff;
+    transition: 0.3s;
+    cursor: pointer;
+    }
+#addcarrinho p{
+  font-size: xx-large;
+  font-weight: bold;
+}
+#addcarrinho:hover{
+background-color: #01a2ff ;
+color: white;
+
+}
+
+.campocompras{
+  position:absolute;
+  background-color: #ffffff;
+  width: 600px;
+  height: 800px;
+  left:1090px;
+  border: solid;
+  border-radius: 10px;
+  border-color:#01BBFF;
+  border-left: #014dff;
+}
+.NomeProduto{
+  position:relative;
+  left: 80px;
+}
+.precocomprar{
+  color: #5dd4ff;
+ position: relative;
+ left: 30px;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.rating {
+  display: inline-block;
+  position: relative;
+  height: 50px;
+  top: -57px;
+  left: 300px;
+  line-height: 50px;
+  font-size: 50px;
+}
+
+.rating label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  cursor: pointer;
+}
+
+.rating label:last-child {
+  position: static;
+}
+
+.rating label:nth-child(1) {
+  z-index: 5;
+}
+
+.rating label:nth-child(2) {
+  z-index: 4;
+}
+
+.rating label:nth-child(3) {
+  z-index: 3;
+}
+
+.rating label:nth-child(4) {
+  z-index: 2;
+}
+
+.rating label:nth-child(5) {
+  z-index: 1;
+}
+
+.rating label input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.rating label .icon {
+  float: left;
+  color: transparent;
+}
+
+.rating label:last-child .icon {
+color: #DB9622;
+}
+.desccomprar{
+  position: relative;
+  font-size: x-large;
+  width: 550px;
+  left: 20px;
+  color:#666666;
+  top: -20px;
+}
+.imagemcomprar{
+  border-radius: 20px;
+   position:relative;
+  left:150px;
+  top: 100px;
+  width: auto;
+  height: 500px;
+}
+.imagem-produto{
+  position: absolute;
+  width: 900px;
+  height: 800px;
+  left: 260px;
+  background-color: #01BBFF;
+  border-radius: 10px;
+
+}
+.CategoriaProduto{
+   position: relative;
+  font-size: x-large;
+  width: 550px;
+  left: 20px;
+  color:#666666;
+  top: 0px;
+}
+#icon_carrinho.destacado {
+    animation: pulse 0.6s ease;
+    filter: drop-shadow(0 0 5px rgb(206, 245, 255));
+}
+
+@keyframes pulse {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+
+
+
+

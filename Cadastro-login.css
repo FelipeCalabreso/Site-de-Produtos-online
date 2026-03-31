@@ -1,0 +1,227 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    color: #01BBFF;
+}
+h2{
+    margin-bottom: 32px;
+    font-size: 60px;
+    text-align: center;
+}
+
+p{
+    margin-bottom: 32px;
+    width: 400px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    button{
+        background:#01BBFF;
+    }
+}
+input{
+      padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    width: 400px;
+}
+button{
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    width: 400px;
+}
+
+input{
+   border-color:#01BBFF ;
+    border-style: solid;
+    background: none
+}
+input:focus{
+    outline-color:#63d3ff;
+}
+input::placeholder{
+    color: #3a3a3a;
+    font-size: small;
+    position: relative;
+    top: 0;
+}
+
+button{
+    margin-top: 8px;
+    font-weight: 700;
+    color: #00bbff;
+    padding: 16px;
+    cursor: pointer;
+    transition: all .3s;
+}
+#btnEntrar{
+    color: white;
+}
+#cadastrarbotao{
+     color: white;
+}
+button:hover{
+    transform: translateY(-2px);
+}
+
+.conteinerPai{
+    height: 100vh;
+    width: 100%;
+    background-image:  url('../imagens/fundo.jpg');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    width: 80%;
+    height: 90vh;
+    background-color: rgb(255, 255, 255);
+    border-radius: 32px;
+    padding: 32px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.esquerda, .direita{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.formLogin, .facaLogin, .formCadastro, .facaCadastro{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.facaLogin, .facaCadastro{
+    position: absolute;
+
+    h2, p{
+        color: rgba(255, 255, 255, 0.8);
+    }
+    button{
+        background-color: white;
+        border: 2px solid rgba(89, 180, 255, 0.8) ;
+    }
+}
+
+
+/*Backgorund móvel*/
+
+.card::after{
+    width: 100%;
+    height: 100%;
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+    transition: all 0.5s ease;
+    background: #00bbff;
+   
+}
+
+/*  LOGIN ACTIVE*/
+.card.loginActive .facaLogin{
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card.loginActive .facaCadastro{
+    transform: translateX(0);
+    transition: all .3s .3s;
+    opacity: 1;
+}
+
+.card.loginActive .formLogin{
+    transition: all .3s .3s;
+    opacity: 1;
+}
+
+.card.loginActive .formCadastro{
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card.loginActive::after{
+    transform:translateX(50%);
+}
+
+
+/*  CADASTRP ACTIVE*/
+.card.cadastroActive .facaCadastro{
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card.cadastroActive .formLogin{
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card.cadastroActive::after{
+    transform:translateX(-50%);
+}
+
+.card.cadastroActive .facaLogin{
+    transform: translateX(0%);
+    transition: all .3s .3s;
+    opacity: 1;
+}
+
+.card.cadastroActive .formCadastro{
+    transition: all .3s .3s;
+    opacity: 1;
+}
+
+
+/*  TRANSITIONS*/
+.card::after {
+    transition: all .5s;
+}
+
+.facaCadastro{
+    transition: all .3s 0;
+    transform: translateX(200%);
+    opacity: 0;
+}
+
+.formLogin{
+    opacity: 0;
+    transition: all .3s 0;
+}
+
+.facaLogin{
+    transition: all .3s 0;
+    transform: translateX(-200%);
+    opacity: 0;
+}
+
+.formCadastro{
+    opacity: 0;
+    transition: all .3s 0;
+}
