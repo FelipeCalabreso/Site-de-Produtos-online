@@ -1,0 +1,834 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/PaginaPrincipal.css">
+    <script src="src/PaginaPrincipal.js" defer></script>
+    <script src="src/geral.js" defer></script>
+    <title>Shopiu</title>
+</head>
+<body>
+
+    </div>
+    <header id="cabeçalho">
+        <div id="header_cor"></div>
+        <input type="text" name="Pesquisa" id="pesquisa" placeholder="buscar no Shopiu">
+        <a href="PaginaPrincipal.html" id="logo"></a>
+        <a href="Cadastro-login.html" id="icon_perfil"></a>
+        <a href="carrinho.html" id="icon_carrinho"></a>
+        <a href="config.html" id="icon_config"></a>
+    </header>
+    <main>
+<section class="slider">
+    <div class="slider-content">
+        <input type="radio" name="btn-radio" id="imagem-1">
+        <input type="radio" name="btn-radio" id="imagem-2">
+        <input type="radio" name="btn-radio" id="imagem-3">
+
+        <div class="slide-box primeiro">
+            <img src="imagens/oiiii.webp" alt="imagem-1">
+        </div>
+
+        <div class="slide-box">
+            <img src="imagens/segunbdaslide.webp" alt="imagem-2">
+        </div>
+
+        <div class="slide-box">
+            <img src="imagens/sl9ide3.webp" alt="imagem-3">
+        </div>
+
+        <div class="nav-auto">
+            <div class="auto-btn1"></div>
+            <div class="auto-btn2"></div>
+            <div class="auto-btn3"></div>
+        </div>
+
+        <div class="nav-manual">
+            <label for="imagem-1" class="manual-btn"></label>
+            <label for="imagem-2" class="manual-btn"></label>
+            <label for="imagem-3" class="manual-btn"></label>
+        </div>
+    </div>
+</section>
+
+        <button id="prom" class="categ" onclick="acinzentar()">
+            <p>Promoções</p>
+        </button>
+        <button id="reg"  class="categ">
+            <p>Na sua região</p>
+        </button>
+        <button id="todas"  class="categ">
+            <p>Todas as categorias</p>
+            <ul class="listcateg">
+              <li class="botaocateg">Eletronicos</li>
+              <li class="botaocateg">Beleza</li>
+              <li class="botaocateg">Pet</li>
+            </ul>
+        </button>
+        
+    </main>
+<section>
+
+    <div class="campo-de-produtos">
+     
+        <div id="Eletrônicos">
+           <div class="backnome">
+            <p id="titulo1" >Eletrônicos</p>
+        </div> 
+        <div id="conteletro">
+            <div class="card">
+                <img src="imagens/caixa-de-som.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Caixa de Som JBL</h1>
+                <h2 class ="descproduto">Desfrute de um som potente e de alta qualidade com a Caixa de Som JBL. Perfeita para festas, eventos ou simplesmente para curtir sua música favorita com amigos.</h2>
+                <span class="preco">R$4̶0̶0̶,00<P class="original">R$200,00</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card precocheio">
+                <img src="imagens/comp.completo.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">PC completo</h1>
+                <h2 class ="descproduto">Um computador completo equipado com tudo o que você precisa para trabalho, estudos ou entretenimento. Com desempenho rápido, armazenamento generoso e gráficos de qualidade, este PC é ideal para multitarefas, jogos e muito mais.</h2>
+                <span class="preco"><P class="original">R$2500,00</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card">
+                <img src="imagens/Fone_eletrônicos.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Fone Brabíssimo</h1>
+                <h2 class ="descproduto">O Fone Brabissimo oferece conforto e qualidade sonora excepcionais. Com cancelamento de ruído e bass potente, é perfeito para quem busca imersão total em músicas, jogos ou chamadas.</h2>
+                <span class="preco">R̶$̶1̶4̶9̶,̶9̶9̶<P class="original">R$20,99</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card precocheio">
+                <img src="imagens/Telefone_eletrônicos.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Telefone incrível</h1>
+                <h2 class ="descproduto">Mais que um simples telefone, este dispositivo combina tecnologia avançada, design elegante e funcionalidades inteligentes.</h2>
+                <span class="preco"><P class="original">R$1567,89</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card precocheio">
+                <img src="imagens/consoleportátil.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Console Portátil</h1>
+                <h2 class ="descproduto">Leve seus jogos para qualquer lugar com este console portátil. Compacto, mas poderoso, ele oferece horas de diversão com gráficos nítidos e controles responsivos.</h2>
+                <span class="preco"><P class="original">R$340,78</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+                </div>
+           <div class="card precocheio">
+                <img src="imagens/nintendo2switch.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Nintendo switch 2</h1>
+                <h2 class ="descproduto">A evolução do console mais versátil do mercado! O Nintendo Switch 2 traz gráficos aprimorados, jogos exclusivos e a possibilidade de jogar tanto na TV quanto em modo portátil.</h2>
+                <span class="preco"><P class="original">R$5879,59</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+
+        </div>
+        </div>
+            <div id="beleza">
+            <div class="backnome"> 
+                <p id="titulo2">Beleza</p>
+            </div>
+            <div id="contbele">
+            <div class="card">
+                <img src="imagens/escolaRicca.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Escova Cabelo</h1>
+                <h2 class ="descproduto">A Escova de Cabelo é a companheira perfeita para cabelos rebeldes! Com cerdas macias e design ergonômico, ela desembaraça até os fios mais teimosos sem causar danos.</h2>
+                <span class="preco">R̶$̶1̶2̶,̶9̶9̶<P class="original">R$9,99</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card precocheio">
+                <img src="imagens/Geldebanho.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Gel de Banho 250ml</h1>
+                <h2 class ="descproduto">Este Gel de Banho transforma seu banho diário em uma experiência luxuosa. Com fragrância refrescante e espuma cremosa, ele limpa e hidrata sua pele, deixando-a suave e cheirosa.</h2>
+                <span class="preco"><P class="original">R$5,68</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card">
+                <img src="imagens/Secador2000w.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Secador Cabelo 3kw</h1>
+                <h2 class ="descproduto">Potência e estilo em um só aparelho! O Secador 2000w seca seus cabelos rapidamente, com fluxo de ar ajustável e tecnologia anti-frizz.</h2>
+                <span class="preco">R̶$̶5̶8̶,̶9̶9̶<P class="original">R$40,00</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card precocheio">
+                <img src="imagens/perfumeSpider.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Perfume Spider-man</h1>
+                <h2 class ="descproduto">Sinta-se como um herói com o Perfume Spider-man! Com notas frescas e juvenis, este fragrância é ideal para os fãs do Homem-Aranha e para quem quer deixar um rastro de aventura por onde passa. </h2>
+                <span class="preco"><P class="original">R$145,55</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card">
+                <img src="imagens/hidratantefacial.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Hidratante Facial</h1>
+                <h2 class ="descproduto">Mantenha sua pele hidratada e radiante com este Hidratante Facial. De textura leve e absorção rápida, ele nutre a pele sem deixá-la oleosa.</h2>
+                <span class="preco">R̶$̶1̶3̶,̶8̶8̶<P class="original">R$13,87</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card precocheio">
+                <img src="imagens/tiara.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Tiara minnie</h1>
+                <h2 class ="descproduto">A Tiara Mimie é o acessório ideal para looks fofos e estilosos. Feita com materiais leves e confortáveis, ela é perfeita para crianças ou adultos que adoram um toque especial no visual.</h2>
+                <span class="preco"><P class="original">R$100,99</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+        </div>
+        
+
+        <div id="Pet">
+        <div class="backnome">
+            <p id="titulo3">Pet</p>
+        </div>
+        <div id="contpet">
+            <div class="card precocheio">
+                <img src="imagens/shampoopet.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Shampoo pets</h1>
+                <h2 class ="descproduto">Shampoo especial para animais de estimação, formulado com ingredientes suaves que limpam profundamente sem irritar a pele. Ideal para manter a pelagem do seu pet macia, brilhante e livre de odores.</h2>
+                <span class="preco"><P class="original">R$54,99</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card">
+                <img src="imagens/bolinha.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Bolinhas cães</h1>
+                <h2 class ="descproduto">Brinquedo resistente e divertido para cães de todos os portes. Perfeito para exercitar e estimular o instinto de caça do seu pet, promovendo horas de diversão e atividade física.</h2>
+                <span class="preco">R̶$̶1̶4̶,̶0̶0̶<P class="original">R$12,00</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card precocheio">
+                <img src="imagens/racao cachorro.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Racao premium</h1>
+                <h2 class ="descproduto">Alimento completo e balanceado, desenvolvido para atender às necessidades nutricionais do seu pet. Com ingredientes selecionados, garante uma dieta saudável e saborosa para cães de todas as idades.</h2>
+                <span class="preco"><P class="original">R$354,90</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card">
+                <img src="imagens/petiscos.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Petiscos para Pet</h1>
+                <h2 class ="descproduto">Deliciosos snacks para recompensar e agradar o seu pet. Feitos com ingredientes naturais, são ideais para treinamento ou simplesmente para demonstrar carinho ao seu animal de estimação.</h2>
+                <span class="preco">R̶$̶1̶7̶,̶5̶0̶<P class="original">R$15,50</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card precocheio">
+                <img src="imagens/ossopet.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Osso cachorro</h1>
+                <h2 class ="descproduto">Osso durável que ajuda na limpeza dos dentes e no fortalecimento da mandíbula do seu cão. Reduz o tártaro e mantém seu pet entretido por longos períodos.</h2>
+                <span class="preco"><P class="original">R$8,50</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+            </div>
+            <div class="card">
+                <img src="imagens/gatobrincando.jpg" class="imagemproduto">
+                <h1 class="nomeproduto">Tubo diversao gato</h1>
+                <h2 class ="descproduto">Brinquedo interativo que estimula o instinto natural de caça dos gatos. Com design inovador, proporciona exercício físico e mental, mantendo seu felino ativo e saudável.</h2>
+                <span class="preco">R̶$̶2̶4̶0̶,̶7̶0̶<P class="original">R$200,00</P></span>
+                <form class="rating">
+                    <label>
+                      <input type="radio" name="stars" value="1" />
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="2" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="3" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>   
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="4" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="stars" value="5" />
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                      <span class="icon">★</span>
+                    </label>
+                  </form>
+                <button  class="addcompra" onclick="comprar(event)">comprar</button>
+              </div>
+             </div>
+          </div id="pet2">
+        </div>
+</section>
+    <footer id="rodapé">
+      <div class="logoembaixo"></div>
+      <ul id="listainicio">
+        <p id="tituloini">Inicio</p>
+        <li>Página Principal</li>
+        <li>Tela compras</li>
+        <li>Cadastro e login</li>
+        <li>Carrinho</li>
+        <li>Configurações</li>
+      </ul>
+
+      <ul id="listasobre">
+        <p id="titulosob">Sobre-Nós</p>
+        <li>Contatos</li>
+        <li>Fotos</li>
+        <li>Nomes</li>
+        <li>Outros projetos</li>
+      </ul>
+    
+        <ul id="listasuport">
+          <p id="titulosup">Suporte</p>
+          <li>Q&A</li>
+          <li>Bugs</li>
+          <li>acessibilidade</li>
+      </ul>
+
+      <a class="iconeinsta" href="https://www.instagram.com/shopiu_af/?utm_source=ig_web_button_share_sheet"></a>
+      <div class="iconezap"></div>
+      <div class="iconegit"></div>
+      <div id="copyright"><p>©2025 Copyright-Trabalho_Vitoria_Apollo&Felipe</p></div>
+    </footer>
+</body>
+</html>
